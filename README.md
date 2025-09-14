@@ -1,70 +1,119 @@
-# Getting Started with Create React App
+# Frontend Basics - Lab 7
+# Burakov Stanislav IP-34
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React application showcasing personal information and interactive features, built as part of Frontend Basics coursework.
 
-## Available Scripts
+## Project Description
 
-In the project directory, you can run:
+This is a multi-page React application that demonstrates various frontend development concepts including:
 
-### `npm start`
+- **Personal Portfolio Page**: Displays personal information including name, birth date, education, hobbies, and favorite movies
+- **Interactive Elements**: Clickable elements that change appearance when clicked
+- **Product Catalog**: A second page featuring a grid of product cards with fruit images and prices
+- **Routing**: Navigation between different pages using React Router
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Main Page (`/`)
+- Personal information display
+- Interactive "Favorite City" section with click effects
+- Prague description with click interactions
+- Image component with:
+  - Size adjustment controls (increase/decrease)
+  - Add/remove image copies
+  - Dynamic image sizing
 
-### `npm test`
+### Task 2 Page (`/task2`)
+- Product gallery showcasing 8 different fruits
+- Product cards with images, names, and prices in Ukrainian Hryvnia (UAH)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Project Structure
 
-### `npm run build`
+```
+src/
+├── components/
+│   ├── Header.js          # Personal information component
+│   ├── Content.js         # Main page content with interactive elements
+│   ├── Task2.js          # Product gallery page
+│   ├── GoodsCard.js      # Individual product card component
+│   ├── Image.js          # Interactive image component
+│   ├── Header.js         # Navigation and personal info
+│   └── *.css             # Component-specific styles
+├── App.js                # Main application component with routing
+├── App.css              # Global application styles
+└── index.js             # Application entry point
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## How to Run Locally
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Prerequisites
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Make sure you have the following installed on your system:
+- **Node.js** (version 14 or higher)
+- **npm** (comes with Node.js)
 
-### `npm run eject`
+### Installation Steps
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Clone or download the project**
+   ```bash
+   # If using git
+   git clone <repository-url>
+   cd Task7/my-app
+   
+   # Or navigate to the project directory
+   cd D:\VyzProjects\FrontEndBasics\Task7\my-app
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+   This will install all required packages listed in `package.json`.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4. **Open your browser**
+   - The application will automatically open in your default browser
+   - If it doesn't open automatically, navigate to `http://localhost:3000`
 
-## Learn More
+### Available Scripts
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- `npm start` - Runs the app in development mode
+- `npm test` - Launches the test runner
+- `npm run build` - Builds the app for production
+- `npm run eject` - Ejects from Create React App (one-way operation)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Usage
 
-### Code Splitting
+1. **Main Page**: View personal information and interact with clickable elements
+2. **Navigation**: Use the "Завдання 2" button to navigate to the product gallery
+3. **Image Controls**: 
+   - Use "+" and "-" buttons to adjust image size
+   - Click "Add Image" to create copies
+   - Click "Remove Image" to remove the last copy
+4. **Product Gallery**: Browse through the fruit product cards
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Development Notes
 
-### Analyzing the Bundle Size
+- The application uses class components for state management in the Content component
+- Images are stored in the `public/GoodsCardIMG/` directory
+- The application is fully responsive and works on different screen sizes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Browser Support
 
-### Making a Progressive Web App
+This application works in all modern browsers including:
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Troubleshooting
 
-### Advanced Configuration
+If you encounter any issues:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. **Port already in use**: If port 3000 is busy, the app will ask to use a different port
+2. **Dependencies issues**: Try deleting `node_modules` and `package-lock.json`, then run `npm install` again
+3. **Build issues**: Make sure you're using Node.js version 14 or higher

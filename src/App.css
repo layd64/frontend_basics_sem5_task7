@@ -1,38 +1,46 @@
 .App {
-  text-align: center;
+  text-align: left;
+  padding: 20px;
+  font-family: Arial, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+#favorite-city.clicked {
+  background-color: #ff4747;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+#prague-description.clicked {
+  background-color: #228b84;
+  color: white;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.image-controls {
+  margin-top: 20px;
+}
+
+.image-controls button {
+  padding: 10px 20px;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: 1px solid #000;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+  margin-right: 10px;
+}
+
+.image-controls button:hover {
+  background-color: #3f82ff;
+  color: #ffffff;
+}
+
+.image-controls button:active {
+  background-color: #27509c;
+}
+
+.image-copy {
+  margin: 10px;
+  display: inline-block;
+  position: relative;
 }
