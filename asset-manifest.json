@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/frontend_basics_sem5_task7/static/css/main.6943f89d.css",
+    "main.js": "/frontend_basics_sem5_task7/static/js/main.c225b108.js",
+    "index.html": "/frontend_basics_sem5_task7/index.html",
+    "main.6943f89d.css.map": "/frontend_basics_sem5_task7/static/css/main.6943f89d.css.map",
+    "main.c225b108.js.map": "/frontend_basics_sem5_task7/static/js/main.c225b108.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6943f89d.css",
+    "static/js/main.c225b108.js"
+  ]
+}
